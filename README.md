@@ -23,6 +23,8 @@ Click these links: opening an `.html` file in the file list shows its source cod
 Three contract-testing tools on one system, the [Swagger Petstore](https://github.com/swagger-api/swagger-petstore),
 which runs as a **private Docker container**. Each tool answers a different question about the API's contract.
 
+## At a glance
+
 |                        |                                                                                                                                                                                                                                                                                                                               |
 | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **System under test**  | Swagger Petstore v3 (third-party, open source) in a private container (`infra/petstore`)                                                                                                                                                                                                                                      |
